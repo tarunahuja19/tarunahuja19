@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="90" viewBox="0 0 1400 90">
+  <defs>
+    <!-- Matches the bottom edge of the tech banner, left to right -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00000d"/>
+      <stop offset="0.1" stop-color="#000018"/>
+      <stop offset="0.2" stop-color="#010020"/>
+      <stop offset="0.3" stop-color="#01062b"/>
+      <stop offset="0.4" stop-color="#02022c"/>
+      <stop offset="0.5" stop-color="#03042e"/>
+      <stop offset="0.6" stop-color="#00002b"/>
+      <stop offset="0.7" stop-color="#010221"/>
+      <stop offset="0.8" stop-color="#00001d"/>
+      <stop offset="0.9" stop-color="#010011"/>
+      <stop offset="1" stop-color="#00000a"/>
+    </linearGradient>
+    <!-- Cyan accent that fades in and out at the ends -->
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ADD8" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#00ADD8" stop-opacity="0.9"/>
+      <stop offset="0.8" stop-color="#00ADD8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#00ADD8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0 H1400 V38 C1220 78 1020 18 760 44 C520 68 260 74 0 40 Z" fill="url(#bg)"/>
+  <path d="M1400 38 C1220 78 1020 18 760 44 C520 68 260 74 0 40" fill="none" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M1400 50 C1220 88 1020 30 760 56 C520 80 260 86 0 52" fill="none" stroke="url(#edge)" stroke-width="1.5" opacity="0.35"/>
+</svg>

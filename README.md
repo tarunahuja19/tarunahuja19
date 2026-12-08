@@ -1,7 +1,9 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/48784001/203785020-2b4826c1-7ddb-4de8-b65b-ebf6e04c5290.jpeg" width="100%" alt="Tech banner" />
+  <img src="https://user-images.githubusercontent.com/48784001/203785020-2b4826c1-7ddb-4de8-b65b-ebf6e04c5290.jpeg" width="100%" alt="Tech banner" align="left" />
+  <img src="./assets/banner-wave.svg" width="100%" alt="" align="left" />
 </p>
+<br clear="all" />
 
 <p align="center">
   <a href="https://github.com/tarunahuja19">
