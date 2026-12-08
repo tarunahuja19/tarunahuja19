@@ -11,13 +11,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="mailto:tarunahuja199@gmail.com"><img src="https://img.shields.io/badge/Email-tarunahuja199%40gmail.com-00ADD8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
-  <a href="https://github.com/tarunahuja19?tab=followers"><img src="https://img.shields.io/github/followers/tarunahuja19?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=00ADD8&labelColor=0d1117" alt="GitHub followers" /></a>
-</p>
-
-<br/>
-
 ## 👋 About Me
 
 I'm a **Computer Science & Engineering** student who loves working on the parts of software that have to stay fast and reliable under load: **scalable backend architectures, distributed systems, and high-performance web applications**.
@@ -26,26 +19,22 @@ I'm a **Computer Science & Engineering** student who loves working on the parts 
 - ⚡ **Interests:** High-throughput services & system design
 - 📫 **Contact:** [tarunahuja199@gmail.com](mailto:tarunahuja199@gmail.com)
 
-<br/>
-
 ## 🛠️ Tech Stack
 
-<p align="center"><b>Languages</b></p>
 <p align="center">
+  <b>Languages</b><br/>
   <img src="https://skillicons.dev/icons?i=c,cpp,js,python,rust,lua" alt="C, C++, JavaScript, Python, Rust, Lua" />
 </p>
 
-<p align="center"><b>Frameworks &amp; Databases</b></p>
 <p align="center">
+  <b>Frameworks &amp; Databases</b><br/>
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres,mongo,redis" alt="React, Node.js, Express, PostgreSQL, MongoDB, Redis" />
 </p>
 
-<p align="center"><b>DevOps &amp; Observability</b></p>
 <p align="center">
+  <b>DevOps &amp; Observability</b><br/>
   <img src="https://skillicons.dev/icons?i=git,github,docker,postman,prometheus,grafana" alt="Git, GitHub, Docker, Postman, Prometheus, Grafana" />
 </p>
-
-<br/>
 
 ## 📊 GitHub Stats
 
@@ -61,8 +50,6 @@ I'm a **Computer Science & Engineering** student who loves working on the parts 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=tarunahuja19&hide_border=true&background=00000000&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8&sideLabels=7d8590&dates=7d8590&currStreakNum=7d8590&sideNums=7d8590&stroke=30363d" alt="GitHub streak" />
 </p>
-
-<br/>
 
 ## 🐍 Contribution Snake
 
