@@ -28,9 +28,9 @@ I'm a **Computer Science & Engineering** student who loves working on the parts 
     <th align="center">DevOps &amp; Observability</th>
   </tr>
   <tr>
-    <td align="center"><img width="230" src="https://skillicons.dev/icons?i=c,cpp,js,python,rust,lua&perline=3" alt="C, C++, JavaScript, Python, Rust, Lua" /></td>
-    <td align="center"><img width="230" src="https://skillicons.dev/icons?i=react,nodejs,express,postgres,mongo,redis&perline=3" alt="React, Node.js, Express, PostgreSQL, MongoDB, Redis" /></td>
-    <td align="center"><img width="230" src="https://skillicons.dev/icons?i=git,github,docker,postman,prometheus,grafana&perline=3" alt="Git, GitHub, Docker, Postman, Prometheus, Grafana" /></td>
+    <td align="center"><img width="160" src="https://skillicons.dev/icons?i=c,cpp,js,python,rust,lua&perline=3" alt="C, C++, JavaScript, Python, Rust, Lua" /></td>
+    <td align="center"><img width="160" src="https://skillicons.dev/icons?i=react,nodejs,express,postgres,mongo,redis&perline=3" alt="React, Node.js, Express, PostgreSQL, MongoDB, Redis" /></td>
+    <td align="center"><img width="160" src="https://skillicons.dev/icons?i=git,github,docker,postman,prometheus,grafana&perline=3" alt="Git, GitHub, Docker, Postman, Prometheus, Grafana" /></td>
   </tr>
 </table>
 
@@ -43,6 +43,10 @@ I'm a **Computer Science & Engineering** student who loves working on the parts 
   <a href="https://github.com/tarunahuja19?tab=repositories">
     <img width="33%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tarunahuja19&layout=compact&hide_border=true&bg_color=00000000&title_color=00ADD8&text_color=7d8590&langs_count=8" alt="Top languages" />
   </a>
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="80%" alt="" />
 </p>
 
 <p align="center">
